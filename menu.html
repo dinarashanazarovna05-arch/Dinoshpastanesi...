@@ -1,0 +1,526 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dinoş Pastanesi - Menü</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css">
+</head>
+<body>
+
+    <header>
+        <a href="index.html" class="logo"><i class="fas fa-birthday-cake"></i> Dinoş Pastanesi</a>
+        <nav>
+            <ul>
+                <li><a href="index.html">Anasayfa</a></li>
+                <li><a href="menu.html">Menü</a></li>
+                <li><a href="contact.html">İletişim</a></li>
+            </ul>
+        </nav>
+        <div class="cart-nav-icon">
+            <i class="fas fa-shopping-basket"></i>
+            <span id="cart-count">0</span>
+        </div>
+    </header>
+
+    <div class="menu-wrapper">
+        <div class="main-menu-content">
+            
+            <h2 id="pastalar" class="menu-section-title">Pasta Çeşitleri</h2>
+            <div class="products">
+
+                <div class="product-card">
+                    <img src="görseller/cilekli pasta.jpg" alt="Çilekli Pasta" class="product-image" onerror="this.src='https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=300'">
+                    <h3 class="product-name">Çilekli Pasta</h3>
+                    <p class="price">₺800.00</p>
+                    <div class="cart-buttons">
+                        <button class="btn-add" onclick="addToCart('Çilekli Pasta', 800)"><i class="fas fa-plus"></i> Ekle</button>
+                        <button class="btn-remove" onclick="removeFromCart('Çilekli Pasta')"><i class="fas fa-minus"></i> Çıkar</button>
+                    </div>
+                </div>
+                    
+
+                <div class="product-card">
+                    <img src="görseller/Dubai cikolatalı pasta.jpg" alt="Dubai Çikolatalı Pasta" class="product-image" onerror="this.src='https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=300'">
+                    <h3 class="product-name">Dubai Çikolatalı Pasta</h3>
+                    <p class="price">₺1000.00</p>
+                    <div class="cart-buttons">
+                        <button class="btn-add" onclick="addToCart('Dubai Çikolatalı Pasta', 1000)"><i class="fas fa-plus"></i> Ekle</button>
+                        <button class="btn-remove" onclick="removeFromCart('Dubai Çikolatalı Pasta')"><i class="fas fa-minus"></i> Çıkar</button>
+                    </div>
+                </div>
+
+
+                <div class="product-card">
+                    <img src="görseller/Oreolu pasta.jpg" alt="Oreolu Pasta" class="product-image" onerror="this.src='https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=300'">
+                    <h3 class="product-name">Oreolu Pasta</h3>
+                    <p class="price">₺910.00</p>
+                    <div class="cart-buttons">
+                        <button class="btn-add" onclick="addToCart('Oreolu Pasta', 910)"><i class="fas fa-plus"></i> Ekle</button>
+                        <button class="btn-remove" onclick="removeFromCart('Oreolu Pasta')"><i class="fas fa-minus"></i> Çıkar</button>
+                    </div>
+                </div>
+
+
+                <div class="product-card">
+                    <img src="görseller/Ganaj.jpg" alt="Çikolatalı Ganaj Pasta" class="product-image" onerror="this.src='https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=300'">
+                    <h3 class="product-name">Çikolatalı Ganaj Pasta</h3>
+                    <p class="price">₺900.00</p>
+                    <div class="cart-buttons">
+                        <button class="btn-add" onclick="addToCart('Çikolatalı Ganaj Pasta', 900)"><i class="fas fa-plus"></i> Ekle</button>
+                        <button class="btn-remove" onclick="removeFromCart('Çikolatalı Ganaj Pasta')"><i class="fas fa-minus"></i> Çıkar</button>
+                    </div>
+                </div>
+
+
+                 <div class="product-card">
+                    <img src="görseller/fıstıklı pasta.jpg" alt="Antep Fıstıklı Pasta" class="product-image" onerror="this.src='https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=300'">
+                    <h3 class="product-name">Antep Fıstıklı Pasta</h3>
+                    <p class="price">₺900.00</p>
+                    <div class="cart-buttons">
+                        <button class="btn-add" onclick="addToCart('Antep Fıstıklı Pasta', 900)"><i class="fas fa-plus"></i> Ekle</button>
+                        <button class="btn-remove" onclick="removeFromCart('Antep Fıstıklı Pasta')"><i class="fas fa-minus"></i> Çıkar</button>
+                    </div>
+                </div>
+
+
+                <div class="product-card">
+                    <img src="görseller/Forero Rocher Pasta.jpg" alt=" Forero Rocher Pasta" class="product-image" onerror="this.src='https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=300'">
+                    <h3 class="product-name">Forero Rocher Pasta</h3>
+                    <p class="price">₺900.00</p>
+                    <div class="cart-buttons">
+                        <button class="btn-add" onclick="addToCart('Forero Rocher Pasta', 900)"><i class="fas fa-plus"></i> Ekle</button>
+                        <button class="btn-remove" onclick="removeFromCart('Forero Rocher Pasta')"><i class="fas fa-minus"></i> Çıkar</button>
+                    </div>
+                </div>
+
+
+                <div class="product-card">
+                    <img src="görseller/Frambuazlı Beyaz Çikolatalı Pasta.jpg" alt=" Frambuazlı Beyaz Çikolatalı Pasta" class="product-image" onerror="this.src='https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=300'">
+                    <h3 class="product-name">Frambuazlı Beyaz Çikolatalı Pasta</h3>
+                    <p class="price">₺900.00</p>
+                    <div class="cart-buttons">
+                        <button class="btn-add" onclick="addToCart('Frambuazlı Beyaz Çikolatalı Pasta', 900)"><i class="fas fa-plus"></i> Ekle</button>
+                        <button class="btn-remove" onclick="removeFromCart('Frambuazlı Beyaz Çikolatalı Pasta')"><i class="fas fa-minus"></i> Çıkar</button>
+                    </div>
+                </div>
+
+
+
+                <div class="product-card">
+                    <img src="görseller/Hindistan cevizli pasta,.jpg" alt=" Hindistan Cevizli Pasta" class="product-image" onerror="this.src='https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=300'">
+                    <h3 class="product-name">Hindistan Cevizli Pasta</h3>
+                    <p class="price">₺900.00</p>
+                    <div class="cart-buttons">
+                        <button class="btn-add" onclick="addToCart('Hindistan Cevizli Pasta', 900)"><i class="fas fa-plus"></i> Ekle</button>
+                        <button class="btn-remove" onclick="removeFromCart('Hindistan Cevizli Pasta')"><i class="fas fa-minus"></i> Çıkar</button>
+                    </div>
+                </div>
+
+
+
+                <div class="product-card">
+                    <img src="görseller/Lemon Curd Cheesecake (Bright & Creamy Citrus Dessert Recipe).jpg" alt=" Limonlu Cheesecake Pasta" class="product-image" onerror="this.src='https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=300'">
+                    <h3 class="product-name">Limonlu Cheesecake Pasta</h3>
+                    <p class="price">₺900.00</p>
+                    <div class="cart-buttons">
+                        <button class="btn-add" onclick="addToCart('Limonlu Cheesecake Pasta', 900)"><i class="fas fa-plus"></i> Ekle</button>
+                        <button class="btn-remove" onclick="removeFromCart('Limonlu Cheesecake Pasta')"><i class="fas fa-minus"></i> Çıkar</button>
+                    </div>
+                </div>
+
+
+
+                <div class="product-card">
+                    <img src="görseller/frambuazlı cheescake.jpg" alt=" Frambuazlı Cheesecake Pasta" class="product-image" onerror="this.src='https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=300'">
+                    <h3 class="product-name">Frambuazlı Cheesecake Pasta</h3>
+                    <p class="price">₺900.00</p>
+                    <div class="cart-buttons">
+                        <button class="btn-add" onclick="addToCart('Frambuazlı Cheesecake Pasta', 900)"><i class="fas fa-plus"></i> Ekle</button>
+                        <button class="btn-remove" onclick="removeFromCart('Frambuazlı Cheesecake Pasta')"><i class="fas fa-minus"></i> Çıkar</button>
+                    </div>
+                </div>
+
+                 <div class="product-card">
+                    <img src="görseller/San Sebastian Cheesecake.jpg" alt=" San Sebastian Cheesecake Pasta" class="product-image" onerror="this.src='https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=300'">
+                    <h3 class="product-name">San Sebastian Cheesecake Pasta</h3>
+                    <p class="price">₺900.00</p>
+                    <div class="cart-buttons">
+                        <button class="btn-add" onclick="addToCart('San Sebastian Cheesecake Pasta', 900)"><i class="fas fa-plus"></i> Ekle</button>
+                        <button class="btn-remove" onclick="removeFromCart('San Sebastian Cheesecake Pasta')"><i class="fas fa-minus"></i> Çıkar</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <img src="görseller/Lotoslu Pasta.jpg" alt=" Lotoslu Pasta" class="product-image" onerror="this.src='https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=300'">
+                    <h3 class="product-name">Lotoslu Pasta</h3>
+                    <p class="price">₺900.00</p>
+                    <div class="cart-buttons">
+                        <button class="btn-add" onclick="addToCart('Lotoslu Pasta', 900)"><i class="fas fa-plus"></i> Ekle</button>
+                        <button class="btn-remove" onclick="removeFromCart('Lotoslu Pasta')"><i class="fas fa-minus"></i> Çıkar</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <img src="görseller/Red Velvet Pasta.webp" alt=" Red Velvet Pasta" class="product-image" onerror="this.src='https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=300'">
+                    <h3 class="product-name">Red Velvet Pasta</h3>
+                    <p class="price">₺900.00</p>
+                    <div class="cart-buttons">
+                        <button class="btn-add" onclick="addToCart('Red Velvet Pasta', 900)"><i class="fas fa-plus"></i> Ekle</button>
+                        <button class="btn-remove" onclick="removeFromCart('Red Velvet Pasta')"><i class="fas fa-minus"></i> Çıkar</button>
+                    </div>
+                </div>
+                </div>
+
+
+            <h2 id="tatlilar" class="menu-section-title">Tatlı Çeşitleri</h2>
+            <div class="products">
+
+                <div class="product-card">
+                    <img src="görseller/Çilekli magnolia.avif" alt="Magnolia" class="product-image" onerror="this.src='https://images.unsplash.com/photo-1551024601-bec78aea704b?w=300'">
+                    <h3 class="product-name">Çilekli Magnolia</h3>
+                    <p class="price">₺90.00</p>
+                    <div class="cart-buttons">
+                        <button class="btn-add" onclick="addToCart(' Çilekli Magnolia', 90)"><i class="fas fa-plus"></i> Ekle</button>
+                        <button class="btn-remove" onclick="removeFromCart(' Çilekli Magnolia')"><i class="fas fa-minus"></i> Çıkar</button>
+                    </div>
+                </div>
+
+
+                   <div class="product-card">
+                    <img src=" görseller/TAS KEBABI – mutfaktaki_com.jpg" alt="Magnolia" class="product-image" onerror="this.src='https://images.unsplash.com/photo-1551024601-bec78aea704b?w=300'">
+                    <h3 class="product-name">Çikolatalı Ekler</h3>
+                    <p class="price">₺90.00</p>
+                    <div class="cart-buttons">
+                        <button class="btn-add" onclick="addToCart('Çikolatalı Ekler', 90)"><i class="fas fa-plus"></i> Ekle</button>
+                        <button class="btn-remove" onclick="removeFromCart('Çikolatalı Ekler')"><i class="fas fa-minus"></i> Çıkar</button>
+                    </div>
+                </div>
+
+                 <div class="product-card">
+                    <img src="görseller/Untitled.jpg" alt="Magnolia" class="product-image" onerror="this.src='https://images.unsplash.com/photo-1551024601-bec78aea704b?w=300'">
+                    <h3 class="product-name">Biskuili Tatlı</h3>
+                    <p class="price">₺90.00</p>
+                    <div class="cart-buttons">
+                        <button class="btn-add" onclick="addToCart('Biskuili Tatlı', 90)"><i class="fas fa-plus"></i> Ekle</button>
+                        <button class="btn-remove" onclick="removeFromCart('Biskuili Tatlı')"><i class="fas fa-minus"></i> Çıkar</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <img src="görseller/Trileçe Tarifi.jpg" alt="Magnolia" class="product-image" onerror="this.src='https://images.unsplash.com/photo-1551024601-bec78aea704b?w=300'">
+                    <h3 class="product-name">Traliçe</h3>
+                    <p class="price">₺90.00</p>
+                    <div class="cart-buttons">
+                        <button class="btn-add" onclick="addToCart('Traliçe', 90)"><i class="fas fa-plus"></i> Ekle</button>
+                        <button class="btn-remove" onclick="removeFromCart('Traliçe')"><i class="fas fa-minus"></i> Çıkar</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <img src="görseller/indir (17).jpg" alt="Magnolia" class="product-image" onerror="this.src='https://images.unsplash.com/photo-1551024601-bec78aea704b?w=300'">
+                    <h3 class="product-name">Kahve Çekirdekli Tiramisu Tatlısı</h3>
+                    <p class="price">₺90.00</p>
+                    <div class="cart-buttons">
+                        <button class="btn-add" onclick="addToCart('Kahve Çekirdekli Tiramisu Tatlısı', 90)"><i class="fas fa-plus"></i> Ekle</button>
+                        <button class="btn-remove" onclick="removeFromCart('Kahve Çekirdekli Tiramisu Tatlısı')"><i class="fas fa-minus"></i> Çıkar</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <img src="görseller/Tangy Lemon Loaf Recipe _ Sweet Glaze (digital Download) - Etsy.jpg" alt="Magnolia" class="product-image" onerror="this.src='https://images.unsplash.com/photo-1551024601-bec78aea704b?w=300'">
+                    <h3 class="product-name">Limonlu Tart</h3>
+                    <p class="price">₺90.00</p>
+                    <div class="cart-buttons">
+                        <button class="btn-add" onclick="addToCart('Limonlu Tart', 90)"><i class="fas fa-plus"></i> Ekle</button>
+                        <button class="btn-remove" onclick="removeFromCart('Limonlu Tart')"><i class="fas fa-minus"></i> Çıkar</button>
+                    </div>
+                </div>
+
+
+                <div class="product-card">
+                    <img src="görseller/sufle.webp" alt="Magnolia" class="product-image" onerror="this.src='https://images.unsplash.com/photo-1551024601-bec78aea704b?w=300'">
+                    <h3 class="product-name">Sufle</h3>
+                    <p class="price">₺90.00</p>
+                    <div class="cart-buttons">
+                        <button class="btn-add" onclick="addToCart('Sufle', 90)"><i class="fas fa-plus"></i> Ekle</button>
+                        <button class="btn-remove" onclick="removeFromCart('Sufle')"><i class="fas fa-minus"></i> Çıkar</button>
+                    </div>
+                </div>
+
+
+                 <div class="product-card">
+                    <img src="görseller/Mosaic Cake (Mozaik Pasta).jpg" alt="Magnolia" class="product-image" onerror="this.src='https://images.unsplash.com/photo-1551024601-bec78aea704b?w=300'">
+                    <h3 class="product-name">Mozaik Kek</h3>
+                    <p class="price">₺90.00</p>
+                    <div class="cart-buttons">
+                        <button class="btn-add" onclick="addToCart('Mozaik Kek', 90)"><i class="fas fa-plus"></i> Ekle</button>
+                        <button class="btn-remove" onclick="removeFromCart('Mozaik Kek')"><i class="fas fa-minus"></i> Çıkar</button>
+                    </div>
+                </div>
+
+
+                 <div class="product-card">
+                    <img src="görseller/18 Easy Dessert Recipes for Every Sweet Tooth.jpg" alt="Magnolia" class="product-image" onerror="this.src='https://images.unsplash.com/photo-1551024601-bec78aea704b?w=300'">
+                    <h3 class="product-name">Brownie</h3>
+                    <p class="price">₺90.00</p>
+                    <div class="cart-buttons">
+                        <button class="btn-add" onclick="addToCart('Brownie', 90)"><i class="fas fa-plus"></i> Ekle</button>
+                        <button class="btn-remove" onclick="removeFromCart('Brownie')"><i class="fas fa-minus"></i> Çıkar</button>
+                    </div>
+                </div>
+
+
+                   <div class="product-card">
+                    <img src="görseller/indir (15).jpg" alt="Magnolia" class="product-image" onerror="this.src='https://images.unsplash.com/photo-1551024601-bec78aea704b?w=300'">
+                    <h3 class="product-name">Mango Aromalı Tatlı</h3>
+                    <p class="price">₺90.00</p>
+                    <div class="cart-buttons">
+                        <button class="btn-add" onclick="addToCart('Mango Aromalı Tatlı', 90)"><i class="fas fa-plus"></i> Ekle</button>
+                        <button class="btn-remove" onclick="removeFromCart('Mango Aromalı Tatlı')"><i class="fas fa-minus"></i> Çıkar</button>
+                    </div>
+                </div>
+
+
+                <div class="product-card">
+                    <img src="görseller/Layered-strawberry.jpg" alt="Magnolia" class="product-image" onerror="this.src='https://images.unsplash.com/photo-1551024601-bec78aea704b?w=300'">
+                    <h3 class="product-name">Çilek Aromalı Tatlı</h3>
+                    <p class="price">₺90.00</p>
+                    <div class="cart-buttons">
+                        <button class="btn-add" onclick="addToCart('Çilek Aromalı Tatlı', 90)"><i class="fas fa-plus"></i> Ekle</button>
+                        <button class="btn-remove" onclick="removeFromCart('Çilek Aromalı Tatlı')"><i class="fas fa-minus"></i> Çıkar</button>
+                    </div>
+                </div>
+
+
+                <div class="product-card">
+                    <img src="görseller/indir (16).jpg" alt="Magnolia" class="product-image" onerror="this.src='https://images.unsplash.com/photo-1551024601-bec78aea704b?w=300'">
+                    <h3 class="product-name">Frambuaz Aromalı Tatlı</h3>
+                    <p class="price">₺90.00</p>
+                    <div class="cart-buttons">
+                        <button class="btn-add" onclick="addToCart('Frambuaz Aromalı Tatlı', 90)"><i class="fas fa-plus"></i> Ekle</button>
+                        <button class="btn-remove" onclick="removeFromCart('Frambuaz Aromalı Tatlı')"><i class="fas fa-minus"></i> Çıkar</button>
+                    </div>
+                </div>
+
+
+                <div class="product-card">
+                    <img src="c:\Users\Dinar\OneDrive\Desktop\DINOSH~1\GRSELL~1\15KVIE~1.JPG" alt="Magnolia" class="product-image" onerror="this.src='https://images.unsplash.com/photo-1551024601-bec78aea704b?w=300'">
+                    <h3 class="product-name">Antep Fıstık Aromalı Tatlı</h3>
+                    <p class="price">₺90.00</p>
+                    <div class="cart-buttons">
+                        <button class="btn-add" onclick="addToCart('Antep Fıstık Aromalı Tatlı', 90)"><i class="fas fa-plus"></i> Ekle</button>
+                        <button class="btn-remove" onclick="removeFromCart('Antep Fıstık Aromalı Tatlı')"><i class="fas fa-minus"></i> Çıkar</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <img src="görseller/Trompe'loei Limão siciliano.jpg" alt="Magnolia" class="product-image" onerror="this.src='https://images.unsplash.com/photo-1551024601-bec78aea704b?w=300'">
+                    <h3 class="product-name">Limon Aromalı Tatlı</h3>
+                    <p class="price">₺90.00</p>
+                    <div class="cart-buttons">
+                        <button class="btn-add" onclick="addToCart('Limon Aromalı Tatlı', 90)"><i class="fas fa-plus"></i> Ekle</button>
+                        <button class="btn-remove" onclick="removeFromCart('Limon Fıstık Aromalı Tatlı')"><i class="fas fa-minus"></i> Çıkar</button>
+                    </div>
+                </div>
+
+                
+                <div class="product-card">
+                    <img src="görseller/Kunefe with Pistachios — Traditional Turkish Dessert with Melting Cheese.jpg" alt="Magnolia" class="product-image" onerror="this.src='https://images.unsplash.com/photo-1551024601-bec78aea704b?w=300'">
+                    <h3 class="product-name">Künefe</h3>
+                    <p class="price">₺90.00</p>
+                    <div class="cart-buttons">
+                        <button class="btn-add" onclick="addToCart('Künefe', 90)"><i class="fas fa-plus"></i> Ekle</button>
+                        <button class="btn-remove" onclick="removeFromCart('Künefe')"><i class="fas fa-minus"></i> Çıkar</button>
+                    </div>
+                </div>
+
+
+
+                 <div class="product-card">
+                    <img src="görseller/Delicious Mini Pistachio Baklava Bites Perfect for Sweet Treats and Party Snacks.jpg" alt="Magnolia" class="product-image" onerror="this.src='https://images.unsplash.com/photo-1551024601-bec78aea704b?w=300'">
+                    <h3 class="product-name">Antep Fıstıklı Baklava</h3>
+                    <p class="price">₺90.00</p>
+                    <div class="cart-buttons">
+                        <button class="btn-add" onclick="addToCart('Antep Fıstıklı Baklava', 90)"><i class="fas fa-plus"></i> Ekle</button>
+                        <button class="btn-remove" onclick="removeFromCart('Antep Fıstıklı Baklava')"><i class="fas fa-minus"></i> Çıkar</button>
+                    </div>
+                </div>
+
+                 <div class="product-card">
+                    <img src="görseller/One of the most delicious forms of baklava is cold baklava with milk - Baklava filled with milk.jpg" alt="Magnolia" class="product-image" onerror="this.src='https://images.unsplash.com/photo-1551024601-bec78aea704b?w=300'">
+                    <h3 class="product-name">Soğuk Baklava</h3>
+                    <p class="price">₺90.00</p>
+                    <div class="cart-buttons">
+                        <button class="btn-add" onclick="addToCart('Soğuk Baklava', 90)"><i class="fas fa-plus"></i> Ekle</button>
+                        <button class="btn-remove" onclick="removeFromCart('Soğuk Baklava')"><i class="fas fa-minus"></i> Çıkar</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <img src="görseller/Traditional Walnut Baklava.jpg" alt="Ekler" class="product-image" onerror="this.src='https://images.unsplash.com/photo-1551024601-bec78aea704b?w=300'">
+                    <h3 class="product-name">Cevizli Baklava</h3>
+                    <p class="price">₺85.00</p>
+                    <div class="cart-buttons">
+                        <button class="btn-add" onclick="addToCart('Cevizli Baklava', 85)"><i class="fas fa-plus"></i> Ekle</button>
+                        <button class="btn-remove" onclick="removeFromCart('Cevizli Baklava')"><i class="fas fa-minus"></i> Çıkar</button>
+                    </div>
+                </div>
+
+            </div>
+
+            <h2 id="icecekler" class="menu-section-title">Sıcak İçecek Çeşitleri</h2>
+            <div class="products">
+
+                <div class="product-card">
+                    <img src="görseller/cay.jpg" alt="Türk Çayı" class="product-image" onerror="this.src='https://images.unsplash.com/photo-1536935338788-846bb9981813?w=300'">
+                    <h3 class="product-name"> Türk Çayı</h3>
+                    <p class="price">₺40.00</p>
+                    <div class="cart-buttons">
+                        <button class="btn-add" onclick="addToCart('Türk Çayı', 40)"><i class="fas fa-plus"></i> Ekle</button>
+                        <button class="btn-remove" onclick="removeFromCart('Türk Çayı')"><i class="fas fa-minus"></i> Çıkar</button>
+                    </div>
+                </div>
+               
+                 <div class="product-card">
+                    <img src="görseller/türk kahvesi.jpg" alt="Türk Çayı" class="product-image" onerror="this.src='https://images.unsplash.com/photo-1536935338788-846bb9981813?w=300'">
+                    <h3 class="product-name"> Geleneksel Türk Kahvesi </h3>
+                    <p class="price">₺40.00</p>
+                    <div class="cart-buttons">
+                        <button class="btn-add" onclick="addToCart(' Geleneksel Türk Kahvesi', 40)"><i class="fas fa-plus"></i> Ekle</button>
+                        <button class="btn-remove" onclick="removeFromCart(' Geleneksel Türk Kahvesi')"><i class="fas fa-minus"></i> Çıkar</button>
+                    </div>
+                </div>
+
+
+                 <div class="product-card">
+                    <img src="görseller/filtre kahve.jpg" alt="Türk Çayı" class="product-image" onerror="this.src='https://images.unsplash.com/photo-1536935338788-846bb9981813?w=300'">
+                    <h3 class="product-name"> Filtre Kahvesi</h3>
+                    <p class="price">₺40.00</p>
+                    <div class="cart-buttons">
+                        <button class="btn-add" onclick="addToCart('Filtre Kahvesi', 40)"><i class="fas fa-plus"></i> Ekle</button>
+                        <button class="btn-remove" onclick="removeFromCart('Filtre Kahvesi')"><i class="fas fa-minus"></i> Çıkar</button>
+                    </div>
+                </div>
+
+
+                 <div class="product-card">
+                    <img src="görseller/salep.jpg" alt="Türk Çayı" class="product-image" onerror="this.src='https://images.unsplash.com/photo-1536935338788-846bb9981813?w=300'">
+                    <h3 class="product-name"> Salep</h3>
+                    <p class="price">₺40.00</p>
+                    <div class="cart-buttons">
+                        <button class="btn-add" onclick="addToCart('Salep', 40)"><i class="fas fa-plus"></i> Ekle</button>
+                        <button class="btn-remove" onclick="removeFromCart('Salep')"><i class="fas fa-minus"></i> Çıkar</button>
+                    </div>
+                </div>
+
+
+
+
+                 <div class="product-card">
+                    <img src="görseller/Bitki çayı.jpg" alt="Türk Çayı" class="product-image" onerror="this.src='https://images.unsplash.com/photo-1536935338788-846bb9981813?w=300'">
+                    <h3 class="product-name"> Bitki Çayı</h3>
+                    <p class="price">₺40.00</p>
+                    <div class="cart-buttons">
+                        <button class="btn-add" onclick="addToCart('Bitki Çayı', 40)"><i class="fas fa-plus"></i> Ekle</button>
+                        <button class="btn-remove" onclick="removeFromCart('Bitki Çayı')"><i class="fas fa-minus"></i> Çıkar</button>
+                    </div>
+                </div>
+
+
+                 <div class="product-card">
+                    <img src="görseller/mocha.avif" alt="Türk Çayı" class="product-image" onerror="this.src='https://images.unsplash.com/photo-1536935338788-846bb9981813?w=300'">
+                    <h3 class="product-name"> Mocha</h3>
+                    <p class="price">₺40.00</p>
+                    <div class="cart-buttons">
+                        <button class="btn-add" onclick="addToCart('Mocha', 40)"><i class="fas fa-plus"></i> Ekle</button>
+                        <button class="btn-remove" onclick="removeFromCart('Mocha')"><i class="fas fa-minus"></i> Çıkar</button>
+                    </div>
+                </div>
+
+
+                 <div class="product-card">
+                    <img src="görseller/indir (18).jpg" alt="Türk Çayı" class="product-image" onerror="this.src='https://images.unsplash.com/photo-1536935338788-846bb9981813?w=300'">
+                    <h3 class="product-name"> Sıcak Çikolata</h3>
+                    <p class="price">₺40.00</p>
+                    <div class="cart-buttons">
+                        <button class="btn-add" onclick="addToCart('Sıcak Çikolata', 40)"><i class="fas fa-plus"></i> Ekle</button>
+                        <button class="btn-remove" onclick="removeFromCart('Sıcak Çikolata')"><i class="fas fa-minus"></i> Çıkar</button>
+                    </div>
+                </div>
+
+
+
+                 <div class="product-card">
+                    <img src="görseller/indir (20).jpg" alt="Türk Çayı" class="product-image" onerror="this.src='https://images.unsplash.com/photo-1536935338788-846bb9981813?w=300'">
+                    <h3 class="product-name"> Cappuccino</h3>
+                    <p class="price">₺40.00</p>
+                    <div class="cart-buttons">
+                        <button class="btn-add" onclick="addToCart('Cappuccino', 40)"><i class="fas fa-plus"></i> Ekle</button>
+                        <button class="btn-remove" onclick="removeFromCart('Cappuccino')"><i class="fas fa-minus"></i> Çıkar</button>
+                    </div>
+                </div>
+
+
+
+
+
+                 <div class="product-card">
+                    <img src="görseller/sıcak beyaz çikolata.jpg" alt="Türk Çayı" class="product-image" onerror="this.src='https://images.unsplash.com/photo-1536935338788-846bb9981813?w=300'">
+                    <h3 class="product-name"> Sıcak Beyaz Çikolata</h3>
+                    <p class="price">₺40.00</p>
+                    <div class="cart-buttons">
+                        <button class="btn-add" onclick="addToCart('Sıcak Beyaz Çikolata', 40)"><i class="fas fa-plus"></i> Ekle</button>
+                        <button class="btn-remove" onclick="removeFromCart('Sıcak Beyaz Çikolata')"><i class="fas fa-minus"></i> Çıkar</button>
+                    </div>
+                </div>
+
+
+
+
+
+                 <div class="product-card">
+                    <img src="görseller/Bitki çayı.jpg" alt="Türk Çayı" class="product-image" onerror="this.src='https://images.unsplash.com/photo-1536935338788-846bb9981813?w=300'">
+                    <h3 class="product-name"> Bitki Çayı</h3>
+                    <p class="price">₺40.00</p>
+                    <div class="cart-buttons">
+                        <button class="btn-add" onclick="addToCart('Bitki Çayı', 40)"><i class="fas fa-plus"></i> Ekle</button>
+                        <button class="btn-remove" onclick="removeFromCart('Bitki Çayı')"><i class="fas fa-minus"></i> Çıkar</button>
+                    </div>
+                </div>
+
+
+                <div class="product-card">
+                    <img src="görseller/Latte.webp" alt="Türk Kahvesi" class="product-image" onerror="this.src='https://images.unsplash.com/photo-1536935338788-846bb9981813?w=300'">
+                    <h3 class="product-name">Latte</h3>
+                    <p class="price">₺60.00</p>
+                    <div class="cart-buttons">
+                        <button class="btn-add" onclick="addToCart('Geleneksel Türk Kahvesi', 60)"><i class="fas fa-plus"></i> Ekle</button>
+                        <button class="btn-remove" onclick="removeFromCart('Geleneksel Türk Kahvesi')"><i class="fas fa-minus"></i> Çıkar</button>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="cart-sidebar">
+            <div class="cart-header">
+                <h3><i class="fas fa-shopping-basket"></i> Sepetiniz</h3>
+            </div>
+            <div id="cart-items" class="cart-items-container">
+                <p class="empty-cart-text">Sepetiniz henüz boş.</p>
+            </div>
+            <div class="cart-footer">
+                <h4>Toplam: <span id="cart-total">₺0.00</span></h4>
+                <button class="btn-order" onclick="alert('Siparişiniz başarıyla alındı! Dinoş Pastanesi keyifli günler diler.')">Siparişi Tamamla</button>
+            </div>
+        </div>
+    </div>
+
+
+    
+    <script src="script.js"></script>
+</body>
+</html>
